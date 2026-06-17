@@ -1,0 +1,26 @@
+{
+  "name": "eplane-clay-studio",
+  "version": "2.0.0",
+  "description": "The ePlane Co. \u2014 Clay Studio Inventory & Project Dashboard (Full-Stack)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node db/init.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^6.9.14"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "notes": {
+    "install": "Run: npm install  (pure JS, no C++ compiler needed)",
+    "database": "Set TURSO_DATABASE_URL + TURSO_AUTH_TOKEN for shared data on Vercel. Without them, a local db/studio.db file is used for development."
+  }
+}
